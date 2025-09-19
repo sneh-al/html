@@ -49,13 +49,13 @@ body {
 
 main {
   flex: 1;
-  max-width: 1400px;
+  max-width: 1440px;
   padding: 1rem;
   margin: 0 auto;
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-  grid-template-rows: auto;
 }
 
 img {
@@ -171,10 +171,10 @@ p {
 
 .card {
   border-radius: 10px;
+  width: 100%;
   background-color: var(--bg-2);
   border: var(--bg-2) solid 1px;
   transition: all 0.3s ease;
-  width: 100%;
 }
 
 .card > div {
@@ -188,4 +188,16 @@ p {
 .card:hover {
   border: var(--bg-3) solid 1px;
   box-shadow: 0 4px 16px var(--bg-3);
+}
+
+@media (min-width: 768px) {
+  .card {
+    width: 48%;
+  }
+}
+
+@media (min-width: 1400px) {
+  .card {
+    width: 45%;
+  }
 }
